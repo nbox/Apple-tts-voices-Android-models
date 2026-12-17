@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "READY",
   "repository": "https://github.com/nbox/Apple-tts-voices-Android-models",
-  "revision": "0000000000000000000000000000000000000000",
+  "revision": "c0caca5c1ab00744fb9072269cba745b782ac3f5",
   "packages": [
     {
       "profile_id": "eloquence-chs-6.1",
