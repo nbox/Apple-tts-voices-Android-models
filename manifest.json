@@ -2,13 +2,13 @@
   "schema_version": 1,
   "status": "READY",
   "repository": "https://github.com/nbox/Apple-tts-voices-Android-models",
-  "revision": "c0caca5c1ab00744fb9072269cba745b782ac3f5",
+  "revision": "0000000000000000000000000000000000000000",
   "packages": [
     {
       "profile_id": "eloquence-chs-6.1",
       "backend": "ELOQUENCE_RESEARCH",
       "version": "eci-chs-6.1",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-chs-6.1-eci-chs-6.1.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/eloquence-chs-6.1-eci-chs-6.1.zip",
       "archive_bytes": 2928264,
       "archive_sha256": "aca9b6ee0f16bc4e1f057659876f33b32b23c58ed06fbec59c682af7721ee66f",
       "payload": [
@@ -38,7 +38,7 @@
       "profile_id": "eloquence-cht-6.1",
       "backend": "ELOQUENCE_RESEARCH",
       "version": "eci-cht-6.1",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-cht-6.1-eci-cht-6.1.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/eloquence-cht-6.1-eci-cht-6.1.zip",
       "archive_bytes": 3871242,
       "archive_sha256": "8381d4e4c8be6473fc2554990b0d0246dedd00bc40f9f2c7f7d754115595badd",
       "payload": [
@@ -73,7 +73,7 @@
       "profile_id": "eloquence-frc-6.1",
       "backend": "ELOQUENCE_RESEARCH",
       "version": "eci-frc-6.1",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-frc-6.1-eci-frc-6.1.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/eloquence-frc-6.1-eci-frc-6.1.zip",
       "archive_bytes": 3600008,
       "archive_sha256": "9841dfde82d51da436c826998c82a74d8a6579770208db114394dae90ab87fa9",
       "payload": [
@@ -103,7 +103,7 @@
       "profile_id": "eloquence-ita-6.1",
       "backend": "ELOQUENCE_RESEARCH",
       "version": "eci-ita-6.1",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-ita-6.1-eci-ita-6.1.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/eloquence-ita-6.1-eci-ita-6.1.zip",
       "archive_bytes": 3190408,
       "archive_sha256": "b3aa9dd0685513b7b630229fefa92abb363486d63b7321c79ba522d75cc2d1de",
       "payload": [
@@ -133,7 +133,7 @@
       "profile_id": "eloquence-reed-enu-6.1",
       "backend": "ELOQUENCE_RESEARCH",
       "version": "eci-enu-6.1",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-reed-enu-6.1-eci-enu-6.1.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/eloquence-reed-enu-6.1-eci-enu-6.1.zip",
       "archive_bytes": 3993224,
       "archive_sha256": "545ca3c894c16e839624e3e94ceb83b6dab3f00c3f66e0b7e3571aefe7c98ae5",
       "payload": [
@@ -163,7 +163,7 @@
       "profile_id": "openevv-enu-source-d3bd41d",
       "backend": "OPENEVV",
       "version": "openevv-enu-d3bd41d",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/openevv-enu-source-d3bd41d-openevv-enu-d3bd41d.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/openevv-enu-source-d3bd41d-openevv-enu-d3bd41d.zip",
       "archive_bytes": 6396754,
       "archive_sha256": "a0b6e998ee0871ca8088be8f99816ea80ff5236df9c41237fd2825bd77402e13",
       "payload": [
@@ -178,7 +178,7 @@
       "profile_id": "openevv-frfr-source-d3bd41d",
       "backend": "OPENEVV",
       "version": "openevv-frfr-d3bd41d",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/openevv-frfr-source-d3bd41d-openevv-frfr-d3bd41d.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/openevv-frfr-source-d3bd41d-openevv-frfr-d3bd41d.zip",
       "archive_bytes": 6396754,
       "archive_sha256": "a0b6e998ee0871ca8088be8f99816ea80ff5236df9c41237fd2825bd77402e13",
       "payload": [
@@ -193,7 +193,7 @@
       "profile_id": "siri-aaron-natural-5030",
       "backend": "SIRI_RESEARCH",
       "version": "aaron-natural-5030",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-aaron-natural-5030-aaron-natural-5030.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-aaron-natural-5030-aaron-natural-5030.zip",
       "archive_bytes": 378131341,
       "archive_sha256": "ea9dcd1b0512dbb9f81133fc8391e4a11ae20c183d9d20034e266e518fb587ae",
       "payload": [
@@ -363,7 +363,7 @@
       "profile_id": "siri-aleksei-source-1112",
       "backend": "SIRI_RESEARCH",
       "version": "aleksei-source-1112",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-aleksei-source-1112-aleksei-source-1112.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-aleksei-source-1112-aleksei-source-1112.zip",
       "archive_bytes": 72863382,
       "archive_sha256": "ea85213bff8961c1cf4749dbe6bb6f6bcd87bc8150991f2a90d48260afe914eb",
       "payload": [
@@ -413,7 +413,7 @@
       "profile_id": "siri-aman-neuralax-1027",
       "backend": "SIRI_RESEARCH",
       "version": "aman-1027",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-aman-neuralax-1027-aman-1027.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-aman-neuralax-1027-aman-1027.zip",
       "archive_bytes": 35029107,
       "archive_sha256": "74b35727eb9a01b9cf0f97b8403879e3955aa7599545eb4c7e9d3f024b0510e4",
       "payload": [
@@ -453,7 +453,7 @@
       "profile_id": "siri-francesca-neural-1061",
       "backend": "SIRI_RESEARCH",
       "version": "francesca-1061",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-francesca-neural-1061-francesca-1061.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-francesca-neural-1061-francesca-1061.zip",
       "archive_bytes": 136577052,
       "archive_sha256": "f50c291cc0c907c850ac9aff6b88bf5814e4dc2b40676b8930d637b51a96702f",
       "payload": [
@@ -528,7 +528,7 @@
       "profile_id": "siri-helena-neural-1068",
       "backend": "SIRI_RESEARCH",
       "version": "helena-1068",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-helena-neural-1068-helena-1068.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-helena-neural-1068-helena-1068.zip",
       "archive_bytes": 145290925,
       "archive_sha256": "7b729668f47aa40d62514f1c8e3d1108578fd7a231874b755a076e5142d72d9c",
       "payload": [
@@ -603,7 +603,7 @@
       "profile_id": "siri-luisa-neural-1011",
       "backend": "SIRI_RESEARCH",
       "version": "luisa-1011",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-luisa-neural-1011-luisa-1011.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-luisa-neural-1011-luisa-1011.zip",
       "archive_bytes": 136385567,
       "archive_sha256": "f0e07829364c006f62aaf5160323a6fd585ee131f5e359681bd743b157ef064e",
       "payload": [
@@ -678,7 +678,7 @@
       "profile_id": "siri-marie-neural-1076",
       "backend": "SIRI_RESEARCH",
       "version": "marie-1076",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-marie-neural-1076-marie-1076.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-marie-neural-1076-marie-1076.zip",
       "archive_bytes": 156641347,
       "archive_sha256": "a168bb6192e90cb4101f879deb8c44a5af698ddc072a5347bd635a372295ca77",
       "payload": [
@@ -753,7 +753,7 @@
       "profile_id": "siri-minji-neural-1039",
       "backend": "SIRI_RESEARCH",
       "version": "minji-1039",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-minji-neural-1039-minji-1039.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-minji-neural-1039-minji-1039.zip",
       "archive_bytes": 136482869,
       "archive_sha256": "dfdca0e2952fc3571406a09a5e1188a67d577ee2a18589b65d8d288b218d8663",
       "payload": [
@@ -828,7 +828,7 @@
       "profile_id": "siri-oren-neural-1033",
       "backend": "SIRI_RESEARCH",
       "version": "oren-1033",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-oren-neural-1033-oren-1033.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-oren-neural-1033-oren-1033.zip",
       "archive_bytes": 138949790,
       "archive_sha256": "616925fea6aa19d86d3f85a9d7e81bdce558edceaef3bfada6a50a1d82087389",
       "payload": [
@@ -903,7 +903,7 @@
       "profile_id": "siri-simone-natural-5029",
       "backend": "SIRI_RESEARCH",
       "version": "simone-natural-5029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-simone-natural-5029-simone-natural-5029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-simone-natural-5029-simone-natural-5029.zip",
       "archive_bytes": 372251486,
       "archive_sha256": "e9f8b2fac05c7d35ee9b6bc78e7087311f3643067b11d1e6d1b3a0b25ea5c777",
       "payload": [
@@ -1073,7 +1073,7 @@
       "profile_id": "siri-simone-neural-1276",
       "backend": "SIRI_RESEARCH",
       "version": "simone-1276",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-simone-neural-1276-simone-1276.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-simone-neural-1276-simone-1276.zip",
       "archive_bytes": 125061643,
       "archive_sha256": "2939cd13a5d4f2dd0e55c75ff3dca31317f33c2a96a60d27d16d83abb435def3",
       "payload": [
@@ -1113,7 +1113,7 @@
       "profile_id": "siri-tara-bn-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-bn-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-bn-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1153,7 +1153,7 @@
       "profile_id": "siri-tara-gu-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-gu-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-gu-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1193,7 +1193,7 @@
       "profile_id": "siri-tara-hi-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-hi-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-hi-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1233,7 +1233,7 @@
       "profile_id": "siri-tara-mr-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-mr-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-mr-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1273,7 +1273,7 @@
       "profile_id": "siri-tara-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1313,7 +1313,7 @@
       "profile_id": "siri-tara-or-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-or-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-or-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1353,7 +1353,7 @@
       "profile_id": "siri-tara-pa-neuralax-1029",
       "backend": "SIRI_RESEARCH",
       "version": "tara-1029",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-pa-neuralax-1029-tara-1029.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-tara-pa-neuralax-1029-tara-1029.zip",
       "archive_bytes": 35029237,
       "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
       "payload": [
@@ -1393,7 +1393,7 @@
       "profile_id": "siri-xander-neural-1045",
       "backend": "SIRI_RESEARCH",
       "version": "xander-1045",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-xander-neural-1045-xander-1045.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-xander-neural-1045-xander-1045.zip",
       "archive_bytes": 135662270,
       "archive_sha256": "bc679d0963866b3112adadff3eb40ee269079707203b259c05fbd2ea739b28f8",
       "payload": [
@@ -1463,7 +1463,7 @@
       "profile_id": "siri-yelena-neural-1125",
       "backend": "SIRI_RESEARCH",
       "version": "yelena-1125",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-yelena-neural-1125-yelena-1125.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-yelena-neural-1125-yelena-1125.zip",
       "archive_bytes": 246449223,
       "archive_sha256": "5159d269ba69f39a7aefb8a36294253c239138303c58263ded0f6f995f9a8271",
       "payload": [
@@ -1503,7 +1503,7 @@
       "profile_id": "siri-yelena-source-1125",
       "backend": "SIRI_RESEARCH",
       "version": "yelena-source-1125",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-yelena-source-1125-yelena-source-1125.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/siri-yelena-source-1125-yelena-source-1125.zip",
       "archive_bytes": 72799293,
       "archive_sha256": "6564108ca79c1928dbf7e882563fc697c3c577210d7b1a1df54ab496dc268720",
       "payload": [
@@ -1554,7 +1554,7 @@
     {
       "package_id": "maui-common",
       "version": "maui-common-v1",
-      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/maui-common-v1.zip",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/model-pack-1.0.0/maui-common-v1.zip",
       "archive_bytes": 6781466,
       "archive_sha256": "9f7db6d68c93cc29295881a522814d02fe0cf47055483eee2a18ba1894837274",
       "payload": [
@@ -1581,5 +1581,5 @@
       ]
     }
   ],
-  "release_tag": "technical-prerelease-0.1"
+  "release_tag": "model-pack-1.0.0"
 }
