@@ -1,0 +1,1585 @@
+{
+  "schema_version": 1,
+  "status": "READY",
+  "repository": "https://github.com/nbox/Apple-tts-voices-Android-models",
+  "revision": "0000000000000000000000000000000000000000",
+  "packages": [
+    {
+      "profile_id": "eloquence-chs-6.1",
+      "backend": "ELOQUENCE_RESEARCH",
+      "version": "eci-chs-6.1",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-chs-6.1-eci-chs-6.1.zip",
+      "archive_bytes": 2928264,
+      "archive_sha256": "aca9b6ee0f16bc4e1f057659876f33b32b23c58ed06fbec59c682af7721ee66f",
+      "payload": [
+        {
+          "file": "libeci.so",
+          "bytes": 303864,
+          "sha256": "96574134899452dcca31eefc96b42e4f80f92c5969022ffd6d5a2eedcd54397d"
+        },
+        {
+          "file": "libc++_shared.so",
+          "bytes": 1794776,
+          "sha256": "e69496a4aeb51ebe61d0775ae9fefc76eee640f12317aa5174da67e5d4ec8fd6"
+        },
+        {
+          "file": "liblocalvoices_eloquence.so",
+          "bytes": 17408,
+          "sha256": "369bc738f8920b7a851c305990559ed75f3fa506aea060fa6da5d274ebd02ac4"
+        },
+        {
+          "file": "libchs.so",
+          "bytes": 811616,
+          "sha256": "a99b01d806381275160104ce86e7a991050c27e6823b2171a3928728687b0c32"
+        }
+      ]
+    },
+    {
+      "profile_id": "eloquence-cht-6.1",
+      "backend": "ELOQUENCE_RESEARCH",
+      "version": "eci-cht-6.1",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-cht-6.1-eci-cht-6.1.zip",
+      "archive_bytes": 3871242,
+      "archive_sha256": "8381d4e4c8be6473fc2554990b0d0246dedd00bc40f9f2c7f7d754115595badd",
+      "payload": [
+        {
+          "file": "libeci.so",
+          "bytes": 303864,
+          "sha256": "96574134899452dcca31eefc96b42e4f80f92c5969022ffd6d5a2eedcd54397d"
+        },
+        {
+          "file": "libc++_shared.so",
+          "bytes": 1794776,
+          "sha256": "e69496a4aeb51ebe61d0775ae9fefc76eee640f12317aa5174da67e5d4ec8fd6"
+        },
+        {
+          "file": "liblocalvoices_eloquence.so",
+          "bytes": 17408,
+          "sha256": "369bc738f8920b7a851c305990559ed75f3fa506aea060fa6da5d274ebd02ac4"
+        },
+        {
+          "file": "libcht.so",
+          "bytes": 811616,
+          "sha256": "b3d3bd0acb92d5c05d96cd0e3e310ee17b441a0fe2c26e1c1456d5647696b475"
+        },
+        {
+          "file": "libchtrom.so",
+          "bytes": 942840,
+          "sha256": "0a90a66a79f10de5a0f8df1c32f9d49f4be0a73f89bbd2a46387fc65c4c1a43a"
+        }
+      ]
+    },
+    {
+      "profile_id": "eloquence-frc-6.1",
+      "backend": "ELOQUENCE_RESEARCH",
+      "version": "eci-frc-6.1",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-frc-6.1-eci-frc-6.1.zip",
+      "archive_bytes": 3600008,
+      "archive_sha256": "9841dfde82d51da436c826998c82a74d8a6579770208db114394dae90ab87fa9",
+      "payload": [
+        {
+          "file": "libeci.so",
+          "bytes": 303864,
+          "sha256": "96574134899452dcca31eefc96b42e4f80f92c5969022ffd6d5a2eedcd54397d"
+        },
+        {
+          "file": "libc++_shared.so",
+          "bytes": 1794776,
+          "sha256": "e69496a4aeb51ebe61d0775ae9fefc76eee640f12317aa5174da67e5d4ec8fd6"
+        },
+        {
+          "file": "liblocalvoices_eloquence.so",
+          "bytes": 17408,
+          "sha256": "369bc738f8920b7a851c305990559ed75f3fa506aea060fa6da5d274ebd02ac4"
+        },
+        {
+          "file": "libfrc.so",
+          "bytes": 1483360,
+          "sha256": "24fcc3fe6352cce059defda62924cd004daa32796553ff9bf5b82306ff5a54a0"
+        }
+      ]
+    },
+    {
+      "profile_id": "eloquence-ita-6.1",
+      "backend": "ELOQUENCE_RESEARCH",
+      "version": "eci-ita-6.1",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-ita-6.1-eci-ita-6.1.zip",
+      "archive_bytes": 3190408,
+      "archive_sha256": "b3aa9dd0685513b7b630229fefa92abb363486d63b7321c79ba522d75cc2d1de",
+      "payload": [
+        {
+          "file": "libeci.so",
+          "bytes": 303864,
+          "sha256": "96574134899452dcca31eefc96b42e4f80f92c5969022ffd6d5a2eedcd54397d"
+        },
+        {
+          "file": "libc++_shared.so",
+          "bytes": 1794776,
+          "sha256": "e69496a4aeb51ebe61d0775ae9fefc76eee640f12317aa5174da67e5d4ec8fd6"
+        },
+        {
+          "file": "liblocalvoices_eloquence.so",
+          "bytes": 17408,
+          "sha256": "369bc738f8920b7a851c305990559ed75f3fa506aea060fa6da5d274ebd02ac4"
+        },
+        {
+          "file": "libita.so",
+          "bytes": 1073760,
+          "sha256": "0dccc1ddf7fc54b746b69214df3c9ab5661ff785188582464caeba458b204a43"
+        }
+      ]
+    },
+    {
+      "profile_id": "eloquence-reed-enu-6.1",
+      "backend": "ELOQUENCE_RESEARCH",
+      "version": "eci-enu-6.1",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/eloquence-reed-enu-6.1-eci-enu-6.1.zip",
+      "archive_bytes": 3993224,
+      "archive_sha256": "545ca3c894c16e839624e3e94ceb83b6dab3f00c3f66e0b7e3571aefe7c98ae5",
+      "payload": [
+        {
+          "file": "libeci.so",
+          "bytes": 303864,
+          "sha256": "96574134899452dcca31eefc96b42e4f80f92c5969022ffd6d5a2eedcd54397d"
+        },
+        {
+          "file": "libenu.so",
+          "bytes": 1876576,
+          "sha256": "4d97e2c9f58b52422d1c0dab788c42d52220f7c32ae9318687d00cba70f689ef"
+        },
+        {
+          "file": "libc++_shared.so",
+          "bytes": 1794776,
+          "sha256": "e69496a4aeb51ebe61d0775ae9fefc76eee640f12317aa5174da67e5d4ec8fd6"
+        },
+        {
+          "file": "liblocalvoices_eloquence.so",
+          "bytes": 17408,
+          "sha256": "369bc738f8920b7a851c305990559ed75f3fa506aea060fa6da5d274ebd02ac4"
+        }
+      ]
+    },
+    {
+      "profile_id": "openevv-enu-source-d3bd41d",
+      "backend": "OPENEVV",
+      "version": "openevv-enu-d3bd41d",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/openevv-enu-source-d3bd41d-openevv-enu-d3bd41d.zip",
+      "archive_bytes": 6396754,
+      "archive_sha256": "a0b6e998ee0871ca8088be8f99816ea80ff5236df9c41237fd2825bd77402e13",
+      "payload": [
+        {
+          "file": "liblocalvoices_openevv.so",
+          "bytes": 6396568,
+          "sha256": "e4650c1b190690c15a70e686686dc8138a928b3d6e62bc5c3d2a4355757bd50e"
+        }
+      ]
+    },
+    {
+      "profile_id": "openevv-frfr-source-d3bd41d",
+      "backend": "OPENEVV",
+      "version": "openevv-frfr-d3bd41d",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/openevv-frfr-source-d3bd41d-openevv-frfr-d3bd41d.zip",
+      "archive_bytes": 6396754,
+      "archive_sha256": "a0b6e998ee0871ca8088be8f99816ea80ff5236df9c41237fd2825bd77402e13",
+      "payload": [
+        {
+          "file": "liblocalvoices_openevv.so",
+          "bytes": 6396568,
+          "sha256": "e4650c1b190690c15a70e686686dc8138a928b3d6e62bc5c3d2a4355757bd50e"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-aaron-natural-5030",
+      "backend": "SIRI_RESEARCH",
+      "version": "aaron-natural-5030",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-aaron-natural-5030-aaron-natural-5030.zip",
+      "archive_bytes": 378131341,
+      "archive_sha256": "ea9dcd1b0512dbb9f81133fc8391e4a11ae20c183d9d20034e266e518fb587ae",
+      "payload": [
+        {
+          "file": "encoder.onnx",
+          "bytes": 159427755,
+          "sha256": "0740ceef48dd7eb60c1fd169655be9807936f67855da0c408c8c1c0a43079088"
+        },
+        {
+          "file": "decoder.onnx",
+          "bytes": 64133496,
+          "sha256": "9ee555abe9067a34d8a66a541a318ad1011887ece78a6509b053cfee6ad336c2"
+        },
+        {
+          "file": "anetec-native-f16.bin",
+          "bytes": 43271122,
+          "sha256": "7fc231f6d7025b45787dba8e616d32cf4a5a3700050f2249647bd25dc923c195"
+        },
+        {
+          "file": "elu-source-f16.bin",
+          "bytes": 63488,
+          "sha256": "3f96c63764ac478dd0303e3e0ad96375a0ee9e1126f614caea968d0b9b1158d8"
+        },
+        {
+          "file": "vq-embeddings-fp16.bin",
+          "bytes": 2097152,
+          "sha256": "64d5a02452be92aa4ce02bbe5c51f30532af986b616fc0709c1ca9927a8c4924"
+        },
+        {
+          "file": "g2p-decoder-step-portable.onnx",
+          "bytes": 19876082,
+          "sha256": "d31d99513dd5f0f7ab59de4a25e8357cc952200ec751e553f364d1658cbc9143"
+        },
+        {
+          "file": "g2p-encoder-portable.onnx",
+          "bytes": 34341782,
+          "sha256": "c8dd41a44ee43b4000a2001cd67467c8ce624b8d3290fb2cf177f6c0b98419f7"
+        },
+        {
+          "file": "g2p-text-tables-private.json",
+          "bytes": 849361,
+          "sha256": "28d78ac63b50cca05e262cbd780817e179422083ed1c1764a9763998ad51f396"
+        },
+        {
+          "file": "enc-dur_input.bin",
+          "bytes": 171008,
+          "sha256": "5abc46e8ee8d8d40fb7895cb3fb9cc426310b2856953ba6271022111a94116b8"
+        },
+        {
+          "file": "enc-enc_prompt_k.bin",
+          "bytes": 684032,
+          "sha256": "6b6f73bd913116412f99ceb302332fc6607781f14d5b2c02d36bdeec3db486ed"
+        },
+        {
+          "file": "enc-prompt_v_1.bin",
+          "bytes": 684032,
+          "sha256": "45e5c64f90ce7bc825bd374cef9c28a6b300fb4db6a81181e27220f123125343"
+        },
+        {
+          "file": "enc-prompt_k_9.bin",
+          "bytes": 1459200,
+          "sha256": "ce3e57f661abb5cbccf5dd0aca8e56dd898bf06924942ea5b862ef07137b41b1"
+        },
+        {
+          "file": "enc-prompt_v_11.bin",
+          "bytes": 1459200,
+          "sha256": "8d04eb91541cd512f487d59e644987c1f2a5b2b41e49d3d21f82f4fabd634de1"
+        },
+        {
+          "file": "enc-cross_prompt_k.bin",
+          "bytes": 1456128,
+          "sha256": "b4e63bd8c31b8cdd8e538e4de5fb6a4ed78a1d8dea9c2ca966eface435f5a122"
+        },
+        {
+          "file": "enc-cross_prompt_v.bin",
+          "bytes": 1456128,
+          "sha256": "c18ac2f69c67feebe822e31d0ea8f89250606feea80b5c899ffc7da0b8556289"
+        },
+        {
+          "file": "prompt_k_vq_0.bin",
+          "bytes": 2918400,
+          "sha256": "0a9349101bb1308df7897fc94231c96b728d15f8c0c931e11e90e1af38ad5e63"
+        },
+        {
+          "file": "prompt_k_vq_1.bin",
+          "bytes": 2918400,
+          "sha256": "d59911321c28ffb855d7980b18f158bdfbb6c9b2605bd038395202f73fc1052f"
+        },
+        {
+          "file": "prompt_k_vq_2.bin",
+          "bytes": 2918400,
+          "sha256": "8db189e4a6dbacdb7d3af85ea17f26fd5b41d352966ef7d6fc3e3585bc268b54"
+        },
+        {
+          "file": "prompt_k_vq_3.bin",
+          "bytes": 2918400,
+          "sha256": "4f25e949f7d547463caedced5e556c28d87ac199295f394954f801b0463040d8"
+        },
+        {
+          "file": "prompt_k_vq_4.bin",
+          "bytes": 2918400,
+          "sha256": "e3d08ab3411985e71cde7f654e30593ea19c3ddcb7b94b3dc05c3c4c44ebb383"
+        },
+        {
+          "file": "prompt_k_vq_5.bin",
+          "bytes": 2918400,
+          "sha256": "23456f10e077f6d160afc605006b71aa6b8d63ecc45e429e117cf7e99c4a0f02"
+        },
+        {
+          "file": "prompt_k_vq_6.bin",
+          "bytes": 2918400,
+          "sha256": "bae20a5ecf4ab710048c74219064cc5c970759e996809d7f1ca9adad73c21e7c"
+        },
+        {
+          "file": "prompt_k_vq_7.bin",
+          "bytes": 2918400,
+          "sha256": "3ed61254a78fbc1c18ab5aa56a2f6567b5452d3230c45b3912858db4aa28506e"
+        },
+        {
+          "file": "prompt_v_vq_0.bin",
+          "bytes": 2918400,
+          "sha256": "5692e0b43a45f0b4205878c6797f8f48d53f5158d5c66cd9c2902adefa733aea"
+        },
+        {
+          "file": "prompt_v_vq_1.bin",
+          "bytes": 2918400,
+          "sha256": "085688d35037acc847bfbac48a93f926f25a34ef56f972446b9acc7a86ee0fa9"
+        },
+        {
+          "file": "prompt_v_vq_2.bin",
+          "bytes": 2918400,
+          "sha256": "81476e7b4d927954c39794feb24dcd24e4575b81ca2c01f92d6cb054ca1eaa14"
+        },
+        {
+          "file": "prompt_v_vq_3.bin",
+          "bytes": 2918400,
+          "sha256": "6ab3f31d522a3a45fce146de8186ea4d3056e103cbb1e9cbcafd8058c5bef73c"
+        },
+        {
+          "file": "prompt_v_vq_4.bin",
+          "bytes": 2918400,
+          "sha256": "e26a33ad97c8fdbd52b318b66de9369be50aa719cf86a6cb4c9d31e35d0fce72"
+        },
+        {
+          "file": "prompt_v_vq_5.bin",
+          "bytes": 2918400,
+          "sha256": "7cf46439183456310350d042675edb1e82f6855093b0e58b03db26a0817b1a9f"
+        },
+        {
+          "file": "prompt_v_vq_6.bin",
+          "bytes": 2918400,
+          "sha256": "7528988f1549bbc51fe3b23e1c28e45c15392c3a7df022069846c07bef340c69"
+        },
+        {
+          "file": "prompt_v_vq_7.bin",
+          "bytes": 2918400,
+          "sha256": "a2b039cb415b9ed2b249c9af2aaf0e69bf1b928a4b3912c7e5c724395e560e44"
+        },
+        {
+          "file": "natural5030-private.json",
+          "bytes": 2105,
+          "sha256": "dd22942b65c31e3b54eb54d895d0f5ea2d3bb804805624b48525cdff8569979a"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-aleksei-source-1112",
+      "backend": "SIRI_RESEARCH",
+      "version": "aleksei-source-1112",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-aleksei-source-1112-aleksei-source-1112.zip",
+      "archive_bytes": 72863382,
+      "archive_sha256": "ea85213bff8961c1cf4749dbe6bb6f6bcd87bc8150991f2a90d48260afe914eb",
+      "payload": [
+        {
+          "file": "acoustic-decoder-dynamic.onnx",
+          "bytes": 9720455,
+          "sha256": "795567f325086a3326a19debd6308f3cd161a97e52be772222d3bba0efff42dc"
+        },
+        {
+          "file": "acoustic-encoder-dynamic.onnx",
+          "bytes": 58450213,
+          "sha256": "de03d1c496301bf9e066c3ada4824c380077c6c025e825d670e7045f8cf063f3"
+        },
+        {
+          "file": "aleksei-config-private.json",
+          "bytes": 1551,
+          "sha256": "707d05ee15fac89c42702bd6c5f26e1d0b92dde042aa6eb86f03a39fe7eccab7"
+        },
+        {
+          "file": "vocoder-h448-original.weights",
+          "bytes": 1872512,
+          "sha256": "94095b777699bc3a81892c89fdf756600c8f0907c81afd79bd2f15e7fb5a428c"
+        },
+        {
+          "file": "broker.hdr",
+          "bytes": 3385,
+          "sha256": "83e58caaaa7ae8afcedfd55f506e135d2a834a9e34058f65f5d17c8e34f96b3f"
+        },
+        {
+          "file": "clc_rur_cfg3.dat",
+          "bytes": 2738236,
+          "sha256": "4d95374a6cf7c0fdef5e707d911d0aac0f90ec3a0f8c07fd03f8d7dcb7d3c0eb"
+        },
+        {
+          "file": "clc_rur_milena_cfg3.dat",
+          "bytes": 62904,
+          "sha256": "944639fec6f024f6fa2acd1b1bd05e229d3cbb543ce49a74679259a6a955040a"
+        },
+        {
+          "file": "uselect_milena_full.dat",
+          "bytes": 12820,
+          "sha256": "4e016ce4fd7a1802e8826fa2420f3891f5c6553bb2b1a509cf2aff9e50842e93"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-aman-neuralax-1027",
+      "backend": "SIRI_RESEARCH",
+      "version": "aman-1027",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-aman-neuralax-1027-aman-1027.zip",
+      "archive_bytes": 35029107,
+      "archive_sha256": "74b35727eb9a01b9cf0f97b8403879e3955aa7599545eb4c7e9d3f024b0510e4",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3386898,
+          "sha256": "d4f2be4784ce67b8e1bfb5ec99aae654bc9b4c17bfedc2c5253b9e59de1d865c"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "ab3650d1358c1e6f685119584de73870a4d587cb14834efb765a03bfef800006"
+        },
+        {
+          "file": "vocoder-aman1027-h384.weights",
+          "bytes": 1256800,
+          "sha256": "71fd00afa0e7351bd9e2d348c5dd89275abfde0d4fc81a044838e3c5d289ac05"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330893,
+          "sha256": "1dd225f64159ba4cf60dfe880042545c3e5eb34128c6791eb5e7d4d0b761b9bb"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-francesca-neural-1061",
+      "backend": "SIRI_RESEARCH",
+      "version": "francesca-1061",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-francesca-neural-1061-francesca-1061.zip",
+      "archive_bytes": 136577052,
+      "archive_sha256": "f50c291cc0c907c850ac9aff6b88bf5814e4dc2b40676b8930d637b51a96702f",
+      "payload": [
+        {
+          "file": "broker.hdr",
+          "bytes": 3326,
+          "sha256": "a6c55fffb7760e19296b2b7c060866d27f39e9c59caabf82f0ca985ea5274fe2"
+        },
+        {
+          "file": "clc_iti_cfg3.dat",
+          "bytes": 777221,
+          "sha256": "9966a60ebb4d996f3c1ac9d5956e5266eb18ba362641f0d86ff2c618325adc7b"
+        },
+        {
+          "file": "clc_iti_alice_cfg3.dat",
+          "bytes": 21799,
+          "sha256": "bf692fa39cf2bec2fa688abac9a135bb8877d2e448ee0dc303d09445de2716b5"
+        },
+        {
+          "file": "clc_eng_cfg3.dat",
+          "bytes": 5735188,
+          "sha256": "6871f79d3fcf672da394240f6ba410057a339e38796bfa79de563e7494c85fdf"
+        },
+        {
+          "file": "uselect_alice_full.dat",
+          "bytes": 10276,
+          "sha256": "f6b01297410fb42afe7f550e2c688972940b3a08e14d7f56156bde5f343d1e8e"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32705288,
+          "sha256": "70ef855c6a134224602f79b1e2ab4971b71335afbb0851a7edd39134ccec6bf8"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524788,
+          "sha256": "1019f73e8cf6ab68722868afc1a38364f3aad1b56fdc608c21c27a03a7112be1"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4606,
+          "sha256": "8971ac1894dffa314568a721fedf01b42d48c47868d46e2354ef5f8382bf1463"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 558,
+          "sha256": "0b079b13dfc648116af5f17b252ba88d7b055ecf38eba69aadbb2372da5c2eea"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72917860,
+          "sha256": "79f480100725f4f7ad97718e7f969313d6dad4354e4eb01ae075c3b890aba055"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997147,
+          "sha256": "bf2e2a112ba022109e77866b16672d457d78326fdd2f52f07c2857ae1528b0c0"
+        },
+        {
+          "file": "vocoder-francesca1061-h448.weights",
+          "bytes": 1872512,
+          "sha256": "2064380b389f6c19e44bf79230d19a93180c0fe0623a6eaca2a7b2309d267e4d"
+        },
+        {
+          "file": "francesca-text-tables.json",
+          "bytes": 4425,
+          "sha256": "1b89d1ebb420ea49d82c68dc9914ef2d9ec7fb2045bfa184b6c54d2eca5949cc"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-helena-neural-1068",
+      "backend": "SIRI_RESEARCH",
+      "version": "helena-1068",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-helena-neural-1068-helena-1068.zip",
+      "archive_bytes": 145290925,
+      "archive_sha256": "7b729668f47aa40d62514f1c8e3d1108578fd7a231874b755a076e5142d72d9c",
+      "payload": [
+        {
+          "file": "broker.hdr",
+          "bytes": 3270,
+          "sha256": "2c314850535b4c2fa5872bd4a0e592168af7fa49cbb2c78202a748cf4b284ff7"
+        },
+        {
+          "file": "clc_ged_cfg4.dat",
+          "bytes": 9427400,
+          "sha256": "84efefae8437fd60d3cc733ecc79a547ee8a32303591dd302d965e42ab1b291c"
+        },
+        {
+          "file": "clc_ged_helena_cfg4.dat",
+          "bytes": 57097,
+          "sha256": "2995da8df1837eac0a9e990bbf00e99260c80d2b44324340540bb72c2bfaa2c6"
+        },
+        {
+          "file": "clc_eng_cfg3.dat",
+          "bytes": 5735188,
+          "sha256": "6871f79d3fcf672da394240f6ba410057a339e38796bfa79de563e7494c85fdf"
+        },
+        {
+          "file": "uselect_helena_full.dat",
+          "bytes": 21424,
+          "sha256": "882e893867174a65e4d049a1d6eb1aabbbc38d424a25d5bc90a13a04f11a2e2f"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32727810,
+          "sha256": "9a6f38ccb60b1978ccf79e68ade2655c22acefb12407f0682dc44d33c546d81a"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524788,
+          "sha256": "92d120449d98b0c9addcfa1cf83b7c264432fe9114b4b80989957694ef64215a"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4606,
+          "sha256": "b3877447299d424e7b5c23986a6ae6413fe63bc232ccca73683fba10045b9e76"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 558,
+          "sha256": "0b079b13dfc648116af5f17b252ba88d7b055ecf38eba69aadbb2372da5c2eea"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72912665,
+          "sha256": "686f01fb366a8c593be5d8cf72196b41235a75a3c72106fe73b0006110dbcd07"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997147,
+          "sha256": "e75985435d425ca96b148ff81fcfd5eabde0df6bb282f01bb677a7bd7e5737d8"
+        },
+        {
+          "file": "vocoder-helena1068-h448.weights",
+          "bytes": 1872512,
+          "sha256": "3e3a31dc27fd25fa9f41f297b47022ea636431d0c0d9796b3d74d86ef38f2d97"
+        },
+        {
+          "file": "helena-text-tables.json",
+          "bytes": 4410,
+          "sha256": "9d76ddc475746dc0b294cb733859af124ad622ab1efbc4f6e3d7826751493006"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-luisa-neural-1011",
+      "backend": "SIRI_RESEARCH",
+      "version": "luisa-1011",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-luisa-neural-1011-luisa-1011.zip",
+      "archive_bytes": 136385567,
+      "archive_sha256": "f0e07829364c006f62aaf5160323a6fd585ee131f5e359681bd743b157ef064e",
+      "payload": [
+        {
+          "file": "broker.hdr",
+          "bytes": 3490,
+          "sha256": "8c14ea022f89e5d4b836076ec6991de181a27b95b52e40cb2f55554b3aca4962"
+        },
+        {
+          "file": "clc_spe_cfg3.dat",
+          "bytes": 639670,
+          "sha256": "9e62ff1b1dd0ae7188570975bf74209caf3332c7431f27904f1a482aebc07fd8"
+        },
+        {
+          "file": "clc_spe_monica_cfg3.dat",
+          "bytes": 21791,
+          "sha256": "7ab577540940a4274d1abe4198780636b279c9f74fbc205d91d837fa21d6710a"
+        },
+        {
+          "file": "clc_eng_cfg3.dat",
+          "bytes": 5735188,
+          "sha256": "6871f79d3fcf672da394240f6ba410057a339e38796bfa79de563e7494c85fdf"
+        },
+        {
+          "file": "uselect_monica_full.dat",
+          "bytes": 10864,
+          "sha256": "57dadb616dd537adb47c8f9e09ab2c109ec7bbbdc851a87290ab7d14797eecda"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32650808,
+          "sha256": "bfe5488765f80b207bb6acaee32e5ecf296ecc3b82ae7271465574b433c58745"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524788,
+          "sha256": "9ccf53c435aad8fe17206a44e6ac0d3caa58cb6495df2300f9f7bae7041cbc87"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4606,
+          "sha256": "844cc0cf14fa1cdac18abe29ab2e7dbbc23df90f1e34daa422f217006dd579c0"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 558,
+          "sha256": "0b079b13dfc648116af5f17b252ba88d7b055ecf38eba69aadbb2372da5c2eea"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72917856,
+          "sha256": "1bb4cf14d7dde46befaf26adac3ae179c7608a4899a63001b742a39776a572d1"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997147,
+          "sha256": "7d7dceb1be9782d1a1c7d0b58cfd5e66b128942252e8d15c1cb0fc7d912adca6"
+        },
+        {
+          "file": "vocoder-luisa1011-h448.weights",
+          "bytes": 1872512,
+          "sha256": "3e7b6d5d5470fe88df34e5873517b0004d45ce36142d1d5f11156d028b8d14c3"
+        },
+        {
+          "file": "luisa-text-tables.json",
+          "bytes": 4243,
+          "sha256": "1bbe5bfb49aab1a719a25269b5c7805da4749a079bffea6a6b0aea153b6bd769"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-marie-neural-1076",
+      "backend": "SIRI_RESEARCH",
+      "version": "marie-1076",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-marie-neural-1076-marie-1076.zip",
+      "archive_bytes": 156641347,
+      "archive_sha256": "a168bb6192e90cb4101f879deb8c44a5af698ddc072a5347bd635a372295ca77",
+      "payload": [
+        {
+          "file": "frontend-encoder.onnx",
+          "bytes": 6877241,
+          "sha256": "f4112c6f3d29ba8fb08362cac651b2ad02c36b2b6e500d316a269506f77564e9"
+        },
+        {
+          "file": "frontend-decoder.onnx",
+          "bytes": 1421636,
+          "sha256": "afdf9023c89c1623f6dcc353a75105422450cccc127cbe42e2256f7d37eb853a"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32678652,
+          "sha256": "1ba4236b290e12f99f5c5c830f01d2c6a69361156ad6817192741d99b651a1a0"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524788,
+          "sha256": "d39b0dfe10abe90f2691be98e4733dba748ed198976bd3843d1e755d84445039"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4606,
+          "sha256": "d909f98dd17aef97eef60c0fc2c21f94e3b5f876a96d17886319798e1ca77324"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 558,
+          "sha256": "0b079b13dfc648116af5f17b252ba88d7b055ecf38eba69aadbb2372da5c2eea"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72917856,
+          "sha256": "711ef3554594602949c296218dc1a8cffa17e72b5083cf59ce384e08d3070f24"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997147,
+          "sha256": "1771ef77cdc7708ebb6d80052d17bbb3cf25f17fac3dbc72e038fbd3737fb49f"
+        },
+        {
+          "file": "vocoder-marie1076-h448.weights",
+          "bytes": 1872512,
+          "sha256": "efde2ea5a4891e146a876d4650857a5fcd590c46659f1182004d063aa4a622f2"
+        },
+        {
+          "file": "pron-dict.db",
+          "bytes": 11472896,
+          "sha256": "537bef2566b865cff3961be58f1f3348a8ab93f8508c13013a789ba90e8ee521"
+        },
+        {
+          "file": "pos-model",
+          "bytes": 6822166,
+          "sha256": "e2a797f6e8373ae8b5f99fae3158db4d5eb2167a95d785fe7ca48454ac1dbda1"
+        },
+        {
+          "file": "phoneme-rules.json",
+          "bytes": 42640,
+          "sha256": "bca3e01a07838dc077040310742bfa13d29a06d50bb6dfc6886b0620536c600d"
+        },
+        {
+          "file": "marie-text-tables.json",
+          "bytes": 6617,
+          "sha256": "a9618a04dadc472e54f3682bf8db8dc549b021c93b90538621634368967ae405"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-minji-neural-1039",
+      "backend": "SIRI_RESEARCH",
+      "version": "minji-1039",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-minji-neural-1039-minji-1039.zip",
+      "archive_bytes": 136482869,
+      "archive_sha256": "dfdca0e2952fc3571406a09a5e1188a67d577ee2a18589b65d8d288b218d8663",
+      "payload": [
+        {
+          "file": "broker.hdr",
+          "bytes": 3376,
+          "sha256": "d9d9bcbed863aafe9b2b2900ec0d2b875c34333f1c78d4744a87d87f791fa019"
+        },
+        {
+          "file": "clc_kok_cfg3.dat",
+          "bytes": 715689,
+          "sha256": "49569d2659ced34b43b407bf6de7401e210c0e0ca3cd492228169f9e8cd71f7d"
+        },
+        {
+          "file": "clc_kok_yuna_cfg3.dat",
+          "bytes": 32305,
+          "sha256": "ffe6b62bd7a7a9c13c0812ef8c4e9cf2dc9fdc31c3bff7f1c48feb108b03d51e"
+        },
+        {
+          "file": "clc_eng_cfg3.dat",
+          "bytes": 5735188,
+          "sha256": "6871f79d3fcf672da394240f6ba410057a339e38796bfa79de563e7494c85fdf"
+        },
+        {
+          "file": "uselect_yuna_full.dat",
+          "bytes": 10284,
+          "sha256": "00c913a42b560e6039c2ecf4aee3e47e64ab6559a5c05f3b3f34df30192daeb5"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32662272,
+          "sha256": "4610f67b7d974b24136d06c7be888c5a4ac5ae18acd273143599a232f109b18e"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524788,
+          "sha256": "c465f980447974f0ec4fa41be68b2949c355fcafbc3cd0273f1468f17464196f"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4606,
+          "sha256": "200814cd396609565012ebc35f002962754d2f4978f2836c2989c44d9468c35d"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 558,
+          "sha256": "0b079b13dfc648116af5f17b252ba88d7b055ecf38eba69aadbb2372da5c2eea"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72917856,
+          "sha256": "6b4d4729044d504437ec4fb9c8d730c8a322edbf71fafd6fd1e3a96f330fbec3"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997147,
+          "sha256": "e2aa7d2f2ab1e4e8e5fafb0d53b3a0e9d0e1cf2ed22ed357bdcc81fa6cd2e571"
+        },
+        {
+          "file": "vocoder-minji1039-h448.weights",
+          "bytes": 1872512,
+          "sha256": "cf7b0ac65f36bd4f29ac6fd7db0bc855a84abbd10e627b01391d83b9152bc929"
+        },
+        {
+          "file": "minji-text-tables.json",
+          "bytes": 4250,
+          "sha256": "052fc108982875ad3e8dbd10e4bb193dda39d5506a57747bef7f74e1707fd5db"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-oren-neural-1033",
+      "backend": "SIRI_RESEARCH",
+      "version": "oren-1033",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-oren-neural-1033-oren-1033.zip",
+      "archive_bytes": 138949790,
+      "archive_sha256": "616925fea6aa19d86d3f85a9d7e81bdce558edceaef3bfada6a50a1d82087389",
+      "payload": [
+        {
+          "file": "broker.hdr",
+          "bytes": 2886,
+          "sha256": "bf4ab863cd99cd8b63f74310a384555f9fe624f1001b2b4299006811248ab28f"
+        },
+        {
+          "file": "clc_jpj_cfg3.dat",
+          "bytes": 3140706,
+          "sha256": "7416f4200832873c25c2619315fc73483913873fa8522691daee7e6a9e3a57a8"
+        },
+        {
+          "file": "clc_jpj_o-ren_cfg3.dat",
+          "bytes": 29540,
+          "sha256": "e425cfd46cf5b07f6110a7619bf876fcd5919a5f0d9a4d8d680fa7168a4c4f51"
+        },
+        {
+          "file": "clc_eng_cfg3.dat",
+          "bytes": 5735188,
+          "sha256": "6871f79d3fcf672da394240f6ba410057a339e38796bfa79de563e7494c85fdf"
+        },
+        {
+          "file": "uselect_o-ren_full.dat",
+          "bytes": 13468,
+          "sha256": "838092f150de10a50d7c9c01eadbac180204e1fec12b91755bf6f7d66af4bb52"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32704056,
+          "sha256": "9b8d670bc9bf1b7ec47ee52f590a2498e259ee89daa0e36752ca4680da175179"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524788,
+          "sha256": "c3de53dfe63df398c2121bdceaf6bcd359ca04c4c02f201349ed7e530751a590"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4606,
+          "sha256": "a3d328825ffd43949c7163a6d01cf138f718b719618b87e84c901dc57f51bcdc"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 558,
+          "sha256": "0b079b13dfc648116af5f17b252ba88d7b055ecf38eba69aadbb2372da5c2eea"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72917855,
+          "sha256": "4a37863eb9a97c955842d148b964bd3d078cb05df2f938defdef2bb181b3a123"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997147,
+          "sha256": "3ab1c0c2a9348d401eed8ada28fcb09273992d320831fd41b85b4bdeb4b160fe"
+        },
+        {
+          "file": "vocoder-oren1033-h448.weights",
+          "bytes": 1872512,
+          "sha256": "821299bdb867275b6ee1dfd251f6c7a1bdae372f808f1e239ba63b107a8caed3"
+        },
+        {
+          "file": "oren-text-tables.json",
+          "bytes": 4442,
+          "sha256": "d009bc2263dea23e0bb6c19f1f6bf848f3cfcd9cbde64922cd25bda60cafa900"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-simone-natural-5029",
+      "backend": "SIRI_RESEARCH",
+      "version": "simone-natural-5029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-simone-natural-5029-simone-natural-5029.zip",
+      "archive_bytes": 372251486,
+      "archive_sha256": "e9f8b2fac05c7d35ee9b6bc78e7087311f3643067b11d1e6d1b3a0b25ea5c777",
+      "payload": [
+        {
+          "file": "encoder.onnx",
+          "bytes": 159427750,
+          "sha256": "1f8673f06fd817603dcb4aa454a120fbbe6268c01849d2c0faf8bb3a16a68533"
+        },
+        {
+          "file": "decoder.onnx",
+          "bytes": 64133491,
+          "sha256": "059858412dbc7f361c4c610239a72513f5e7db4be3d1a06dfe59b8055967d720"
+        },
+        {
+          "file": "anetec-native-f16.bin",
+          "bytes": 43271122,
+          "sha256": "7fc231f6d7025b45787dba8e616d32cf4a5a3700050f2249647bd25dc923c195"
+        },
+        {
+          "file": "elu-source-f16.bin",
+          "bytes": 63488,
+          "sha256": "3f96c63764ac478dd0303e3e0ad96375a0ee9e1126f614caea968d0b9b1158d8"
+        },
+        {
+          "file": "g2p-decoder-step-portable.onnx",
+          "bytes": 19876082,
+          "sha256": "d31d99513dd5f0f7ab59de4a25e8357cc952200ec751e553f364d1658cbc9143"
+        },
+        {
+          "file": "g2p-encoder-portable.onnx",
+          "bytes": 34341782,
+          "sha256": "c8dd41a44ee43b4000a2001cd67467c8ce624b8d3290fb2cf177f6c0b98419f7"
+        },
+        {
+          "file": "g2p-text-tables-private.json",
+          "bytes": 849361,
+          "sha256": "28d78ac63b50cca05e262cbd780817e179422083ed1c1764a9763998ad51f396"
+        },
+        {
+          "file": "enc-dur_input.bin",
+          "bytes": 173056,
+          "sha256": "e02505d2d866449d411cdb3c54c941fdc7c9e384a012235aa0312d14b1fb5f58"
+        },
+        {
+          "file": "enc-enc_prompt_k.bin",
+          "bytes": 692224,
+          "sha256": "a0e8e86c6d37f4a52a2c74eb8d1e5cebb9586eab434e7ff9c1b01b1bed0e1fd5"
+        },
+        {
+          "file": "enc-prompt_v_1.bin",
+          "bytes": 692224,
+          "sha256": "d619dda56a0d6fb4ad7e3de358b1bdb7e25c6041fee3664b1d45914c7c963d99"
+        },
+        {
+          "file": "enc-prompt_k_9.bin",
+          "bytes": 1631232,
+          "sha256": "301c13033e9aaa9d07fd08071c3459c65022d33e85f2525579c3a9b578c8e168"
+        },
+        {
+          "file": "enc-prompt_v_11.bin",
+          "bytes": 1631232,
+          "sha256": "cbb148c803549d1a1bd1c221d7fd94ffd803c9b4ce8d670dc2abee04ec232ccf"
+        },
+        {
+          "file": "enc-cross_prompt_k.bin",
+          "bytes": 1628160,
+          "sha256": "f811b7a1f9efca93ec8578262e5f1e5b2afb4149310f01a9fee789d9a585926c"
+        },
+        {
+          "file": "enc-cross_prompt_v.bin",
+          "bytes": 1628160,
+          "sha256": "372990dbe95d177f8b33fcdd485a516e06fb1b3a4ee1ce744aa856bd4955dbf3"
+        },
+        {
+          "file": "prompt_k_vq_0.bin",
+          "bytes": 2506752,
+          "sha256": "d1204fd311b44ffa3f120532406257f15ce6a942d92c7d84b292b16201f13f7b"
+        },
+        {
+          "file": "prompt_v_vq_0.bin",
+          "bytes": 2506752,
+          "sha256": "82d8f14366864d6c33c98d204aadb2d4ac4bd33f5eb25c86cabf39df6b22a89b"
+        },
+        {
+          "file": "prompt_k_vq_1.bin",
+          "bytes": 2506752,
+          "sha256": "3ab57ad8473f8d5022d0e3f13f68f6ad8665c0471f0ff38bf071a5427e8c75c0"
+        },
+        {
+          "file": "prompt_v_vq_1.bin",
+          "bytes": 2506752,
+          "sha256": "9238ccb440cbccb3b02f65494877e7c7f1e9b5144a59a3a02e03f54bb3a469b9"
+        },
+        {
+          "file": "prompt_k_vq_2.bin",
+          "bytes": 2506752,
+          "sha256": "908f04298e41ac4d7b4e0106a79c33a4093b65025f2ece15b91859155eb06fea"
+        },
+        {
+          "file": "prompt_v_vq_2.bin",
+          "bytes": 2506752,
+          "sha256": "e0130821a546d29fcaf2380ea5f9f082636e1641953834c0ae9d87f1f19ebb94"
+        },
+        {
+          "file": "prompt_k_vq_3.bin",
+          "bytes": 2506752,
+          "sha256": "53674e8497782eae5ef721bb86da77028171776e07a601437e147a35d1aa1c9e"
+        },
+        {
+          "file": "prompt_v_vq_3.bin",
+          "bytes": 2506752,
+          "sha256": "a04a3c485f7a89c6df96a34a2e5bce7c9697b4331e0b10456b18b11954a4cf20"
+        },
+        {
+          "file": "prompt_k_vq_4.bin",
+          "bytes": 2506752,
+          "sha256": "6745be0771b09edfed16647c946acd6154bf4fc06cad5cdf193b35e3a6bad990"
+        },
+        {
+          "file": "prompt_v_vq_4.bin",
+          "bytes": 2506752,
+          "sha256": "a33cdb302d342eb8d8d8e4d3bf1b8ad39a8a26c7ee0be2d8c8a25bcd7a8e4633"
+        },
+        {
+          "file": "prompt_k_vq_5.bin",
+          "bytes": 2506752,
+          "sha256": "ff4b8380f1f7edcd6a057633675619b5d6461b060ad42fbb0ffb415a50db705c"
+        },
+        {
+          "file": "prompt_v_vq_5.bin",
+          "bytes": 2506752,
+          "sha256": "8e43a1675a380c77a3f66fb14a85d02011a2dd02ff686b0afce2fa26e11b3984"
+        },
+        {
+          "file": "prompt_k_vq_6.bin",
+          "bytes": 2506752,
+          "sha256": "4417faf513304b888837c47bd5bb41ff4a5870aa7eae9cdf0255857779a60887"
+        },
+        {
+          "file": "prompt_v_vq_6.bin",
+          "bytes": 2506752,
+          "sha256": "3d90766747a7fdada701be1750c4c2abc66ddaabfa0113b4b34c217e15b7ee4c"
+        },
+        {
+          "file": "prompt_k_vq_7.bin",
+          "bytes": 2506752,
+          "sha256": "293bb3b391adc051815497c814e98d9c481352c13a532e1427a8a69743e6198e"
+        },
+        {
+          "file": "prompt_v_vq_7.bin",
+          "bytes": 2506752,
+          "sha256": "be119ecc9bba79490196cdd6711aad497337fc20b6a3ada1fe2e1dfae7745fe2"
+        },
+        {
+          "file": "vq-embeddings-fp16.bin",
+          "bytes": 2097152,
+          "sha256": "64d5a02452be92aa4ce02bbe5c51f30532af986b616fc0709c1ca9927a8c4924"
+        },
+        {
+          "file": "natural5029-private.json",
+          "bytes": 2068,
+          "sha256": "8dccbe37aeb4b510f9879ee98de06c90d2ab179d906cb272247428750b8f5257"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-simone-neural-1276",
+      "backend": "SIRI_RESEARCH",
+      "version": "simone-1276",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-simone-neural-1276-simone-1276.zip",
+      "archive_bytes": 125061643,
+      "archive_sha256": "2939cd13a5d4f2dd0e55c75ff3dca31317f33c2a96a60d27d16d83abb435def3",
+      "payload": [
+        {
+          "file": "acoustic-decoder-dynamic.onnx",
+          "bytes": 9701523,
+          "sha256": "086169125ebf415d4713a803bb0919685f50f844f219e2fe72055053519aac54"
+        },
+        {
+          "file": "acoustic-encoder-dynamic.onnx",
+          "bytes": 58419337,
+          "sha256": "08c51218fd425846c82efe3d3188505e323c95f8d237d71027b39dd6eb83ee92"
+        },
+        {
+          "file": "g2p-decoder-step-portable.onnx",
+          "bytes": 19876082,
+          "sha256": "d31d99513dd5f0f7ab59de4a25e8357cc952200ec751e553f364d1658cbc9143"
+        },
+        {
+          "file": "g2p-encoder-portable.onnx",
+          "bytes": 34341782,
+          "sha256": "c8dd41a44ee43b4000a2001cd67467c8ce624b8d3290fb2cf177f6c0b98419f7"
+        },
+        {
+          "file": "g2p-text-tables-private.json",
+          "bytes": 849361,
+          "sha256": "28d78ac63b50cca05e262cbd780817e179422083ed1c1764a9763998ad51f396"
+        },
+        {
+          "file": "vocoder-h448-original.weights",
+          "bytes": 1872512,
+          "sha256": "6ff0d8aa1fbc9d8482145a8c4de9743b74df75dc878b2c1f427fa921fdab52b7"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-bn-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-bn-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-gu-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-gu-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-hi-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-hi-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-mr-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-mr-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-or-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-or-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-tara-pa-neuralax-1029",
+      "backend": "SIRI_RESEARCH",
+      "version": "tara-1029",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-tara-pa-neuralax-1029-tara-1029.zip",
+      "archive_bytes": 35029237,
+      "archive_sha256": "5b35637f3d8c1ef0cc63fd2462a7ba556147bd3c01d333f0069dba0ce7f2a928",
+      "payload": [
+        {
+          "file": "tts-encoder.onnx",
+          "bytes": 16294431,
+          "sha256": "701c35847a7b1ed1942c2e3839d403ea16ce0a017943df973750ead40ace9cca"
+        },
+        {
+          "file": "tts-decoder.onnx",
+          "bytes": 12496382,
+          "sha256": "610eb1e0d67cc6df110d99ffc7a77fcfce5aed70a33310c43b68f4525f75e8ae"
+        },
+        {
+          "file": "acoustic-encoder.onnx",
+          "bytes": 3387030,
+          "sha256": "c8a85f7c1136b7c3dca34144f6064dfcfae9b3c4a5376cd4da5d4986dfd4fed1"
+        },
+        {
+          "file": "acoustic-decoder.onnx",
+          "bytes": 1262733,
+          "sha256": "6ae0f7d18d196114a76ece74e74c9db98cc55778f77f34de6e047160d8bdebed"
+        },
+        {
+          "file": "vocoder-tara1029-h384.weights",
+          "bytes": 1256800,
+          "sha256": "5e4e5adfd3ef8d5b56429792a06a356e112649f097f8603047a51da743ebb4d8"
+        },
+        {
+          "file": "tara-text-tables-private.json",
+          "bytes": 330891,
+          "sha256": "1443f3ddc9c3c1a551a3f1bf6f28110386d3773e24a902ecd0029e0c8bc5f382"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-xander-neural-1045",
+      "backend": "SIRI_RESEARCH",
+      "version": "xander-1045",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-xander-neural-1045-xander-1045.zip",
+      "archive_bytes": 135662270,
+      "archive_sha256": "bc679d0963866b3112adadff3eb40ee269079707203b259c05fbd2ea739b28f8",
+      "payload": [
+        {
+          "file": "broker.hdr",
+          "bytes": 3550,
+          "sha256": "8c598ff5f05cf6180c1acc1777f32e94fd9d946c75a750cc6d610916671ab20a"
+        },
+        {
+          "file": "clc_enz_cfg3.dat",
+          "bytes": 5604461,
+          "sha256": "0ba45a1837ee89babc4aff6371cec208048272fd3b025ec232568818893bc791"
+        },
+        {
+          "file": "clc_enz_tessa_cfg3.dat",
+          "bytes": 21058,
+          "sha256": "b599960a898d10e053f68717b60f405a81bcbe8a8f955e89406806e7483792f4"
+        },
+        {
+          "file": "uselect_tessa_full.dat",
+          "bytes": 14908,
+          "sha256": "9c019be2e24fdc67c87fefccdc75267083a853a5a4f6d5a4e8281c661de19bd4"
+        },
+        {
+          "file": "tacotron-encoder.onnx",
+          "bytes": 32697090,
+          "sha256": "65e6c321156d8be56265dedb15fd68629add9d02c37b3bef98e2ec455a266f09"
+        },
+        {
+          "file": "tacotron-memory.onnx",
+          "bytes": 524789,
+          "sha256": "2449f2d8f0200c9fde80bf5b4b44290301910836a87870970bb4da1353817865"
+        },
+        {
+          "file": "tacotron-decoder-step.onnx",
+          "bytes": 72917857,
+          "sha256": "be3ac0e2d5b6e3d1b09b49ae0a12896cfcfbdf4a6b5748dd9a025a5867969c9d"
+        },
+        {
+          "file": "tacotron-postnet.onnx",
+          "bytes": 21997148,
+          "sha256": "c156ec7318b030ce02dfbf0e15d4b3b5ee5e6c6f460f283693884ededd57d46e"
+        },
+        {
+          "file": "tacotron-location.onnx",
+          "bytes": 4607,
+          "sha256": "22e08f7d5df60cd438b36bf2450caa2e2d57ae8b96c9b1d0fddb45ed2166bc3f"
+        },
+        {
+          "file": "tacotron-context.onnx",
+          "bytes": 559,
+          "sha256": "67323e9207df7c6db4a0636707ed8cd1132a11ab3b5535f8702585db935981af"
+        },
+        {
+          "file": "vocoder-xander1045-h448.weights",
+          "bytes": 1872512,
+          "sha256": "c2d5459c67bd0771512b801cc94a7ec0b0f12be373b3b76e40ff776b5b85e327"
+        },
+        {
+          "file": "xander-text-tables.json",
+          "bytes": 1831,
+          "sha256": "38ef87b74c25b39a8a2333910bf22e67bfd95b3ecb1c78694f789c6930708dff"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-yelena-neural-1125",
+      "backend": "SIRI_RESEARCH",
+      "version": "yelena-1125",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-yelena-neural-1125-yelena-1125.zip",
+      "archive_bytes": 246449223,
+      "archive_sha256": "5159d269ba69f39a7aefb8a36294253c239138303c58263ded0f6f995f9a8271",
+      "payload": [
+        {
+          "file": "acoustic-decoder-dynamic.onnx",
+          "bytes": 9701533,
+          "sha256": "c036557be105323db1ea58afb7fbf9eb421bb6883d28e426e15333d6f44f52f6"
+        },
+        {
+          "file": "acoustic-encoder-dynamic.onnx",
+          "bytes": 58404659,
+          "sha256": "d84b081e16b215baf5d4433cfcfd26628b2f66d816988165e2880373d89e8488"
+        },
+        {
+          "file": "rur_milena_embedded-high_1-0-6.dat",
+          "bytes": 176463924,
+          "sha256": "a3904a4b02530ac7f6f436674aa29c97f659823fb2fab4f6c904ad7dc68fc0bf"
+        },
+        {
+          "file": "ve_pipeline_rur_milena_22_embedded-high_1-0-6.hdr",
+          "bytes": 3601,
+          "sha256": "fb4bebde9f449410fefa206fd8abd51a52969875137696283aeb175ce12fb5d7"
+        },
+        {
+          "file": "vocoder-h448-original.weights",
+          "bytes": 1872512,
+          "sha256": "c2adfb0bc87d12a6412b37352a523ad3b2b6aebd4585bb1fbc7c46d989f1e0c2"
+        },
+        {
+          "file": "yelena-config-private.json",
+          "bytes": 1896,
+          "sha256": "a6da4f7a3170331b300690de0065c9846781f3dd7093b0ce794cc3b74a4e5ead"
+        }
+      ]
+    },
+    {
+      "profile_id": "siri-yelena-source-1125",
+      "backend": "SIRI_RESEARCH",
+      "version": "yelena-source-1125",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/siri-yelena-source-1125-yelena-source-1125.zip",
+      "archive_bytes": 72799293,
+      "archive_sha256": "6564108ca79c1928dbf7e882563fc697c3c577210d7b1a1df54ab496dc268720",
+      "payload": [
+        {
+          "file": "acoustic-decoder-dynamic.onnx",
+          "bytes": 9701533,
+          "sha256": "c036557be105323db1ea58afb7fbf9eb421bb6883d28e426e15333d6f44f52f6"
+        },
+        {
+          "file": "acoustic-encoder-dynamic.onnx",
+          "bytes": 58404659,
+          "sha256": "d84b081e16b215baf5d4433cfcfd26628b2f66d816988165e2880373d89e8488"
+        },
+        {
+          "file": "vocoder-h448-original.weights",
+          "bytes": 1872512,
+          "sha256": "c2adfb0bc87d12a6412b37352a523ad3b2b6aebd4585bb1fbc7c46d989f1e0c2"
+        },
+        {
+          "file": "broker.hdr",
+          "bytes": 3385,
+          "sha256": "83e58caaaa7ae8afcedfd55f506e135d2a834a9e34058f65f5d17c8e34f96b3f"
+        },
+        {
+          "file": "clc_rur_cfg3.dat",
+          "bytes": 2738236,
+          "sha256": "4d95374a6cf7c0fdef5e707d911d0aac0f90ec3a0f8c07fd03f8d7dcb7d3c0eb"
+        },
+        {
+          "file": "clc_rur_milena_cfg3.dat",
+          "bytes": 62904,
+          "sha256": "944639fec6f024f6fa2acd1b1bd05e229d3cbb543ce49a74679259a6a955040a"
+        },
+        {
+          "file": "uselect_milena_full.dat",
+          "bytes": 12820,
+          "sha256": "4e016ce4fd7a1802e8826fa2420f3891f5c6553bb2b1a509cf2aff9e50842e93"
+        },
+        {
+          "file": "yelena-source-config-private.json",
+          "bytes": 1926,
+          "sha256": "9131f8b0003a051d421926d8409c96ce7c5dfa9c3b9f6ce01d0232df1b941c92"
+        }
+      ]
+    }
+  ],
+  "shared_packages": [
+    {
+      "package_id": "maui-common",
+      "version": "maui-common-v1",
+      "archive_url": "https://github.com/nbox/Apple-tts-voices-Android-models/releases/download/technical-prerelease-0.1/maui-common-v1.zip",
+      "archive_bytes": 6781466,
+      "archive_sha256": "9f7db6d68c93cc29295881a522814d02fe0cf47055483eee2a18ba1894837274",
+      "payload": [
+        {
+          "file": "clm.dat",
+          "bytes": 5857444,
+          "sha256": "7f8ee92cd518caca453b3cf6bd0f7d30f77056842f821925558f39cbc479f798"
+        },
+        {
+          "file": "clmnn.dat",
+          "bytes": 521214,
+          "sha256": "708a4985544e9c8cce80dea0a3635289e2191cb30f5a97da52c7ce08eb48c99d"
+        },
+        {
+          "file": "msp.dat",
+          "bytes": 213872,
+          "sha256": "dce2428a49595d8ca2cb9d90d1414077169c9cc64908ca27b81077bed371b967"
+        },
+        {
+          "file": "sysdct.dat",
+          "bytes": 188392,
+          "sha256": "b95b1299ac62db71cf22ef7d1589463140c54346ef545da0e40c02f034ffa689"
+        }
+      ]
+    }
+  ],
+  "release_tag": "technical-prerelease-0.1"
+}
