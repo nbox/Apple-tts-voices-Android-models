@@ -1,0 +1,49 @@
+name: Publish model release
+
+on:
+  push:
+    tags: ['technical-prerelease-*', 'v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Existing tag to release'
+        required: true
+        type: string
+      prerelease:
+        description: 'Mark as prerelease'
+        required: false
+        default: true
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate manifest
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, urllib.parse
+          p=json.loads(pathlib.Path('manifest.json').read_text())
+          assert len(p['packages']) == 28, len(p['packages'])
+          assert len(p['shared_packages']) == 1
+          for x in p['packages'] + p['shared_packages']:
+              u=x.get('archive_url','')
+              assert urllib.parse.urlparse(u).hostname == 'github.com', u
+              assert x.get('archive_sha256') and len(x['archive_sha256']) == 64
+          print('manifest validated: 28 voice packages + Maui common')
+          PY
+      - name: Create or update GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          TAG="${INPUT_TAG:-${GITHUB_REF_NAME}}"
+          PRE="${INPUT_PRERELEASE:-true}"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes-file README.md $( [ "$PRE" = true ] && printf '%s' --prerelease )
+          echo "Release ready: $TAG"
+          echo "Binary assets are uploaded by tools/publish_release_assets.py from the owner workstation."
