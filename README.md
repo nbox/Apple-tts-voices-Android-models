@@ -1,6 +1,6 @@
 # Apple TTS Voices for Android — Model Repository
 
-Release assets for the **Apple TTS Voices for Android** application.
+Release assets for the **Apple TTS Voices for Android** application https://github.com/nbox/Apple-TTS-Voices-for-Android.
 
 This repository contains the immutable model-package index and release metadata. Large ZIP archives are published as GitHub Release assets and are intentionally excluded from Git history.
 
